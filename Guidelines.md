@@ -66,7 +66,7 @@ Students present their final project!
 1. ****Be backed by a MySQL Database and an ORM (not necessarily Sequelize, could be your own);****
 
 
-1. ****Have both GET and POST routes for retrieving and adding new data;****
+1. ****Have both GET, POST, and DELETE routes for retrieving and adding new data;****
 
 
 1. ****Be deployed using Heroku (with Data), or some other service (AWS, DigitalOcean, Surge, etc);****
