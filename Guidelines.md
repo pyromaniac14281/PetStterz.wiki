@@ -72,7 +72,7 @@ Students present their final project!
 1. ****Be deployed using Heroku (with Data), or some other service (AWS, DigitalOcean, Surge, etc);****
 
 
-1. ****Utilize at least two new library, package, or technology that we haven’t discussed;****
+1. ****Utilize at least **TWO new library, package, or technology that we haven’t discussed;****
 
 
 1. ****Have a polished frontend / UI;****
